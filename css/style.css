@@ -1,0 +1,265 @@
+/* =========================
+   1. GLOBAL STYLES
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f6f0;
+  color: #333333;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* =========================
+   2. HEADER AND NAVIGATION
+========================= */
+
+header {
+  background-color: #183d32;
+  color: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo a {
+  color: white;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.navbar a {
+  color: white;
+  font-size: 15px;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #c69c45;
+}
+
+/* =========================
+   3. HERO SECTION
+========================= */
+
+.hero {
+  min-height: 500px;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("../images/aksum.jpg") center/cover no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 40px 20px;
+}
+
+.hero-content {
+  max-width: 750px;
+}
+
+.hero h2 {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.hero a {
+  display: inline-block;
+  background-color: #c69c45;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.hero a:hover {
+  background-color: #a77e2f;
+}
+
+/* =========================
+   4. INTRODUCTION SECTION
+========================= */
+
+.introduction {
+  padding: 70px 10%;
+  text-align: center;
+  background-color: white;
+}
+
+.intro-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.introduction h2 {
+  color: #183d32;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.introduction p {
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+
+.introduction a {
+  display: inline-block;
+  background-color: #183d32;
+  color: white;
+  padding: 11px 23px;
+  border-radius: 5px;
+}
+
+.introduction a:hover {
+  background-color: #285b49;
+}
+
+/* =========================
+   5. FEATURED DESTINATIONS
+========================= */
+
+.featured-destinations {
+  padding: 70px 7%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-heading h2 {
+  color: #183d32;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.destination-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.destination-card {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding-bottom: 25px;
+  transition: transform 0.3s;
+}
+
+.destination-card:hover {
+  transform: translateY(-5px);
+}
+
+.destination-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.destination-card h3 {
+  color: #183d32;
+  font-size: 22px;
+  margin: 18px 20px 10px;
+}
+
+.destination-card p {
+  margin: 0 20px 20px;
+  font-size: 15px;
+}
+
+.destination-card a {
+  display: inline-block;
+  margin-left: 20px;
+  color: #a77e2f;
+  font-weight: bold;
+}
+
+.destination-card a:hover {
+  color: #183d32;
+}
+
+/* =========================
+   6. FOOTER
+========================= */
+
+footer {
+  background-color: #183d32;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+/* =========================
+   7. RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .destination-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero h2 {
+    font-size: 32px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .destination-container {
+    grid-template-columns: 1fr;
+  }
+
+  .introduction,
+  .featured-destinations {
+    padding: 45px 6%;
+  }
+}
