@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T19:51:48+03:00",
+  "title": "Design System: Discover Tigray",
+  "extensions": {
+    "colorMeta": {
+      "forest": {
+        "role": "primary",
+        "displayName": "Highland Forest",
+        "canonical": "#183d32"
+      },
+      "heritage-gold": {
+        "role": "secondary",
+        "displayName": "Heritage Gold",
+        "canonical": "#c69c45"
+      },
+      "heritage-gold-readable": {
+        "role": "secondary",
+        "displayName": "Readable Heritage Gold",
+        "canonical": "#8b641e"
+      },
+      "heritage-gold-hover": {
+        "role": "secondary",
+        "displayName": "Deep Heritage Gold",
+        "canonical": "#76551e"
+      }
+    },
+    "shadows": [
+      {
+        "name": "homepage-destination-feature",
+        "value": "0 8px 24px rgba(24, 61, 50, 0.1)",
+        "purpose": "Soft forest-tinted depth for the homepage's asymmetric destination features."
+      }
+    ],
+    "motion": [
+      {
+        "name": "color-transition",
+        "value": "color 0.2s cubic-bezier(0.2, 0.7, 0.2, 1)",
+        "purpose": "Navigation link hover and current-state color."
+      },
+      {
+        "name": "feature-lift",
+        "value": "transform 0.24s cubic-bezier(0.2, 0.7, 0.2, 1)",
+        "purpose": "Homepage destination features rise 3px on hover."
+      }
+    ],
+    "breakpoints": [
+      { "name": "tablet", "value": "900px" },
+      { "name": "mobile", "value": "600px" },
+      { "name": "compact-mobile", "value": "380px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "High-contrast heritage-gold hero action with a deeper gold hover state.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Explore Destinations</a>",
+      "css": ".ds-btn-primary { display: inline-block; background: #8b641e; color: #ffffff; padding: 12px 24px; border-radius: 6px; font-weight: 700; transition: background-color 0.2s cubic-bezier(0.2,0.7,0.2,1), transform 0.2s cubic-bezier(0.2,0.7,0.2,1); } .ds-btn-primary:hover { background: #76551e; transform: translateY(-2px); } .ds-btn-primary:focus-visible { outline: 3px solid #ffffff; outline-offset: 4px; } .ds-btn-primary:active { background: #76551e; }"
+    },
+    {
+      "name": "Introduction Link",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Visually secondary forest-green link from the homepage introduction.",
+      "html": "<a class=\"ds-btn-secondary\" href=\"#\">Explore Our Region</a>",
+      "css": ".ds-btn-secondary { display: inline-block; background: #183d32; color: #ffffff; padding: 11px 23px; border-radius: 6px; font-weight: 700; transition: background-color 0.2s cubic-bezier(0.2,0.7,0.2,1), transform 0.2s cubic-bezier(0.2,0.7,0.2,1); } .ds-btn-secondary:hover { background: #285b49; transform: translateY(-2px); } .ds-btn-secondary:focus-visible { outline: 3px solid #183d32; outline-offset: 4px; } .ds-btn-secondary:active { background: #285b49; }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "description": "White links in the forest-green header.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\">Destinations</a></nav>",
+      "css": ".ds-nav { background: #183d32; padding: 18px clamp(20px,5.5vw,80px); } .ds-nav a { color: #ffffff; font: 600 15px/1.4 Arial, sans-serif; transition: color 0.2s cubic-bezier(0.2,0.7,0.2,1); } .ds-nav a:hover, .ds-nav a[aria-current=page] { color: #c69c45; } .ds-nav a[aria-current=page] { font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .35em; } .ds-nav a:focus-visible { outline: 3px solid #c69c45; outline-offset: 4px; }"
+    },
+    {
+      "name": "Skip Link",
+      "kind": "accessibility",
+      "refersTo": "skip-link",
+      "description": "Keyboard-revealed link before the header that moves focus to the page's main content.",
+      "html": "<a class=\"skip-link\" href=\"#main-content\">Skip to main content</a>",
+      "css": ".skip-link { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } .skip-link:focus-visible { position: fixed; z-index: 1000; top: 1rem; left: 1rem; width: auto; height: auto; padding: .875rem 1rem; overflow: visible; clip-path: none; background: #183d32; color: #ffffff; outline: 3px solid #c69c45; outline-offset: 4px; border-radius: 6px; }"
+    },
+    {
+      "name": "Footer",
+      "kind": "custom",
+      "description": "Centered white footer copy on forest green.",
+      "html": "<footer class=\"ds-footer\"><p>Discover Tigray</p></footer>",
+      "css": ".ds-footer { background: #183d32; color: #ffffff; text-align: center; padding: 28px clamp(20px,5.5vw,80px); border-top: 3px solid #c69c45; font: 15px/1.5 Arial, sans-serif; } .ds-footer p { margin: 5px 0; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Tigray Field Guide",
+      "overview": "The shared system frames the tourism content as the Tigray Field Guide. Georgia headings bring an editorial character; Arial keeps body copy and navigation familiar. Forest green anchors the frame, warm paper carries the reading surface, and heritage gold marks navigation and actions. Shared typography, spacing, color, focus, and current-page treatments unify all five pages.\n\nThe homepage pairs a scenic Aksum hero with an editorial introduction and an asymmetric destination feature layout: Gheralta leads, Aksum is an open text feature, and Debre Damo is a compact image feature. Destinations presents a prominent Aksum image-and-text feature followed by Gheralta and Debre Damo supporting features. History & Culture alternates image and text across three stories before a forest-green Cultural Identity close. Food & Traditions features Tihlo prominently, gives Himbasha and the Coffee Ceremony distinct supporting layouts, and closes with a forest-green Traditions and Hospitality section. The Travel Guide is text-first, with separated travel-advice rows, a responsible-visiting section, and a forest-green What Makes Tigray Special conclusion.",
+    "keyCharacteristics": [
+      "Georgia headlines create an editorial field-guide voice; Arial keeps long copy and navigation familiar.",
+      "Forest green anchors navigation, headings, and the footer; warm paper grounds the reading surface.",
+      "Heritage gold remains the identity accent, with darker accessible gold shades for text and button surfaces.",
+        "Shared spacing and content widths unify five distinct editorial page compositions."
+    ],
+    "rules": [
+      {
+        "name": "The Forest and Gold Rule",
+        "body": "Keep forest green structural and gold as the interactive accent. Use the readable dark-gold tokens where gold carries text or a button background.",
+        "section": "colors"
+      },
+      {
+        "name": "The Light Lift Rule",
+        "body": "Reserve soft forest-tinted elevation for the homepage's asymmetric destination features. Let the other pages establish hierarchy through whitespace, image scale, and color surfaces.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Editorial Composition Rule",
+        "body": "Keep each page's distinct structure: scenic homepage hero and asymmetric features; Aksum-led destinations feature with two supporting stories; alternating culture stories and green close; prominent Tihlo feature with two supporting food stories and green close; and text-first travel guidance with separated advice rows and a green conclusion.",
+        "section": "layout"
+      }
+    ],
+    "dos": [
+      "Do use Georgia for major headings and Arial for body, navigation, and labels.",
+      "Do reserve #c69c45 for accents on forest green; use #8b641e for gold text or button surfaces on light backgrounds.",
+      "Do retain the aria-current page underline and visible focus-visible outlines.",
+      "Do preserve each page's editorial composition while sharing the same typography, palette, spacing, and accessible interaction states."
+    ],
+    "donts": [
+      "Don't reduce body copy below the established 1rem card / 1.0625rem page sizes to force a layout fit.",
+      "Don't use the light heritage-gold token behind white text or for text on white surfaces.",
+      "Don't remove or obscure current-page or keyboard-focus states when refining navigation."
+    ]
+  }
+}

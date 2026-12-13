@@ -8,16 +8,17 @@
   </head>
 
   <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <!-- Header and Navigation -->
     <header>
-      <h1 class="logo">
+      <div class="logo">
         <a href="index.html">Discover Tigray</a>
-      </h1>
+      </div>
 
       <nav class="navbar">
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="destinations.html" aria-current="page">Destinations</a></li>
           <li><a href="culture.html">History & Culture</a></li>
           <li><a href="food.html">Food & Traditions</a></li>
           <li><a href="travel.html">Travel Guide</a></li>
@@ -26,64 +27,64 @@
     </header>
 
     <!-- Main Content -->
-    <main>
-      <section class="featured-destinations">
-        <!-- Page Introduction -->
-        <div class="section-heading">
-          <h2>Explore the Destinations of Tigray</h2>
+    <main id="main-content" class="destinations-page">
+      <section class="destinations-intro" aria-labelledby="destinations-title">
+        <h1 id="destinations-title">Explore the Destinations of Tigray</h1>
+        <p>
+          Discover ancient historical sites, remarkable architecture,
+          beautiful mountains, and the extraordinary heritage of Tigray.
+        </p>
+      </section>
 
-          <p>
-            Discover ancient historical sites, remarkable architecture,
-            beautiful mountains, and the extraordinary heritage of Tigray.
-          </p>
-        </div>
-
-        <!-- Destination Cards -->
-        <div class="destination-container">
-          <!-- Aksum -->
-          <article class="destination-card">
-            <img src="images/aksum.jpg" alt="Ancient stone stelae in Aksum" />
-
-            <h3>Aksum</h3>
-
+      <section class="destinations-featured" aria-label="Featured destination">
+        <article class="destination-feature">
+          <img src="images/aksum.jpg" alt="Ancient stone stelae in Aksum" />
+          <div class="destination-feature-copy">
+            <h2>Aksum</h2>
             <p>
               Aksum is one of Ethiopia's most historically significant cities.
               It was the center of the ancient Kingdom of Aksum, known for its
               impressive stone obelisks, archaeological remains, and rich
               historical heritage.
             </p>
+          </div>
+        </article>
+      </section>
+
+      <section class="destinations-supporting" aria-label="More destinations">
+        <div class="destinations-supporting-grid">
+          <article class="destination-support">
+            <div class="destination-support-image">
+              <img
+                src="images/gheralta_mountains.jpg"
+                alt="Mountain landscape of Gheralta"
+              />
+            </div>
+            <div class="destination-support-copy">
+              <h2>Gheralta Mountains</h2>
+              <p>
+                The Gheralta Mountains are famous for their dramatic rock
+                formations, beautiful landscapes, and ancient rock-hewn churches
+                built into the surrounding mountains.
+              </p>
+            </div>
           </article>
 
-          <!-- Gheralta Mountains -->
-          <article class="destination-card">
-            <img
-              src="images/gheralta_mountains.jpg"
-              alt="Mountain landscape of Gheralta"
-            />
-
-            <h3>Gheralta Mountains</h3>
-
-            <p>
-              The Gheralta Mountains are famous for their dramatic rock
-              formations, beautiful landscapes, and ancient rock-hewn churches
-              built into the surrounding mountains.
-            </p>
-          </article>
-
-          <!-- Debre Damo -->
-          <article class="destination-card">
-            <img
-              src="images/debre-damo.jpg"
-              alt="Historic Debre Damo monastery"
-            />
-
-            <h3>Debre Damo</h3>
-
-            <p>
-              Debre Damo is a historic monastery in Tigray, recognized for its
-              religious significance, traditional architecture, and distinctive
-              location on a flat-topped mountain.
-            </p>
+          <article class="destination-support">
+            <div class="destination-support-image">
+              <img
+                src="images/debre-damo.jpg"
+                alt="Historic Debre Damo monastery"
+              />
+            </div>
+            <div class="destination-support-copy">
+              <h2>Debre Damo</h2>
+              <p>
+                Debre Damo is a historic monastery in Tigray, recognized for its
+                religious significance, traditional architecture, and distinctive
+                location on a flat-topped mountain.
+              </p>
+            </div>
           </article>
         </div>
       </section>

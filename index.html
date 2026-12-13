@@ -7,13 +7,14 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
-      <h1 class="logo">
+      <div class="logo">
         <a href="index.html">Discover Tigray</a>
-      </h1>
+      </div>
       <nav class="navbar">
         <ul>
-          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html" aria-current="page">Home</a></li>
           <li><a href="destinations.html">Destinations</a></li>
           <li><a href="culture.html">History & Culture</a></li>
           <li><a href="food.html">Food & Traditions</a></li>
@@ -21,10 +22,15 @@
         </ul>
       </nav>
     </header>
-    <main>
-      <section class="hero">
-        <div class="hero-content">
-          <h2>Discover the Beauty of Tigray</h2>
+    <main id="main-content">
+      <section class="hero home-hero">
+        <img
+          class="home-hero-image"
+          src="images/aksum.jpg"
+          alt="Ancient stone stelae in Aksum"
+        />
+        <div class="hero-content home-hero-content">
+          <h1>Discover the Beauty of Tigray</h1>
           <p>
             Explore the rich history, unique culture, beautiful landscapes, and
             remarkable heritage of Tigray, Ethiopia.
@@ -32,8 +38,8 @@
           <a href="destinations.html">Explore Destinations</a>
         </div>
       </section>
-      <section class="introduction">
-        <div class="intro-content">
+      <section class="introduction home-introduction">
+        <div class="intro-content home-intro-content">
           <h2>Welcome to Tigray</h2>
           <p>
             Tigray is a region in northern Ethiopia with a rich history, unique
@@ -47,8 +53,8 @@
           <a href="destinations.html">Explore Our Region</a>
         </div>
       </section>
-      <section class="featured-destinations">
-        <div class="section-heading">
+      <section class="featured-destinations home-featured">
+        <div class="section-heading home-featured-heading">
           <h2>Explore Our Featured Destinations</h2>
           <p>
             Discover some of the most remarkable historical and natural
@@ -56,53 +62,47 @@
           </p>
         </div>
 
-        <div class="destination-container">
-          <!-- Aksum -->
-          <article class="destination-card">
-            <img src="images/aksum.jpg" alt="Ancient stone stelae in Aksum" />
-
-            <h3>Aksum</h3>
-
-            <p>
-              Discover the ancient Kingdom of Aksum, famous for its historical
-              obelisks, archaeological sites, and rich heritage.
-            </p>
-
-            <a href="destinations.html">Explore More</a>
-          </article>
-
+        <div class="destination-container home-destination-grid">
           <!-- Gheralta Mountains -->
-          <article class="destination-card">
+          <article class="home-destination home-destination--lead">
             <img
               src="images/gheralta_mountains.jpg"
               alt="Mountain landscape of Gheralta"
             />
+            <div class="home-destination-copy">
+              <h3>Gheralta Mountains</h3>
+              <p>
+                Experience the breathtaking mountains, dramatic rock formations,
+                and historic rock-hewn churches of Gheralta.
+              </p>
+              <a href="destinations.html">Explore More</a>
+            </div>
+          </article>
 
-            <h3>Gheralta Mountains</h3>
-
+          <!-- Aksum -->
+          <article class="home-destination home-destination--aksum">
+            <h3>Aksum</h3>
             <p>
-              Experience the breathtaking mountains, dramatic rock formations,
-              and historic rock-hewn churches of Gheralta.
+              Discover the ancient Kingdom of Aksum, famous for its historical
+              obelisks, archaeological sites, and rich heritage.
             </p>
-
             <a href="destinations.html">Explore More</a>
           </article>
 
           <!-- Debre Damo -->
-          <article class="destination-card">
+          <article class="home-destination home-destination--debre">
             <img
               src="images/debre-damo.jpg"
               alt="Historic Debre Damo monastery"
             />
-
-            <h3>Debre Damo</h3>
-
-            <p>
-              Learn about the historic monastery of Debre Damo, known for its
-              distinctive architecture and religious heritage.
-            </p>
-
-            <a href="destinations.html">Explore More</a>
+            <div class="home-destination-copy">
+              <h3>Debre Damo</h3>
+              <p>
+                Learn about the historic monastery of Debre Damo, known for its
+                distinctive architecture and religious heritage.
+              </p>
+              <a href="destinations.html">Explore More</a>
+            </div>
           </article>
         </div>
       </section>

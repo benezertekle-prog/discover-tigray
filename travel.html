@@ -8,6 +8,7 @@
   </head>
 
   <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
       <div class="logo">
         <a href="index.html">Discover Tigray</a>
@@ -19,62 +20,63 @@
           <li><a href="destinations.html">Destinations</a></li>
           <li><a href="culture.html">History & Culture</a></li>
           <li><a href="food.html">Food & Traditions</a></li>
-          <li><a href="travel.html">Travel Guide</a></li>
+          <li><a href="travel.html" aria-current="page">Travel Guide</a></li>
         </ul>
       </nav>
     </header>
 
-    <main>
-      <section class="introduction">
-        <div class="intro-content">
-          <h2>Plan Your Journey to Tigray</h2>
-          <p>
-            Planning a trip is an important part of having a good travel
-            experience. This guide introduces some useful things to consider
-            before exploring the historical places, beautiful landscapes, and
-            cultural heritage of Tigray.
-          </p>
+    <main id="main-content" class="travel-page">
+      <section class="travel-intro" aria-labelledby="travel-title">
+        <h1 id="travel-title">Plan Your Journey to Tigray</h1>
+        <p>
+          This page provides general educational travel guidance. Planning a trip is an important part of having a good travel
+          experience. This guide introduces some useful things to consider
+          before exploring the historical places, beautiful landscapes, and
+          cultural heritage of Tigray. Independently verify current travel
+          conditions and destination accessibility before making travel plans.
+        </p>
+      </section>
+
+      <section class="travel-preparation" aria-labelledby="travel-tips-title">
+        <div class="travel-preparation-inner">
+          <div class="travel-preparation-heading">
+            <h2 id="travel-tips-title">Travel Tips</h2>
+            <p>Some important things to consider before your journey.</p>
+          </div>
+
+          <div class="travel-tips-list">
+            <article class="travel-tip">
+              <h3>Plan Your Visit</h3>
+              <p>
+                Research the places you want to visit and plan your journey in
+                advance. Check current local conditions and whether destinations
+                are accessible before travelling.
+              </p>
+            </article>
+
+            <article class="travel-tip">
+              <h3>Prepare Your Essentials</h3>
+              <p>
+                Carry suitable clothing, comfortable shoes, drinking water,
+                personal necessities, and important travel documents.
+              </p>
+            </article>
+
+            <article class="travel-tip">
+              <h3>Respect Local Culture</h3>
+              <p>
+                Learn about local customs and traditions. Dress respectfully when
+                visiting religious places and always ask permission before taking
+                photographs of people.
+              </p>
+            </article>
+          </div>
         </div>
       </section>
 
-      <section class="featured-destinations">
-        <div class="section-heading">
-          <h2>Travel Tips</h2>
-          <p>Some important things to consider before your journey.</p>
-        </div>
-
-        <div class="destination-container">
-          <article class="destination-card">
-            <h3>Plan Your Visit</h3>
-            <p>
-              Research the places you want to visit and plan your journey in
-              advance. Check current local conditions and whether destinations
-              are accessible before travelling.
-            </p>
-          </article>
-
-          <article class="destination-card">
-            <h3>Prepare Your Essentials</h3>
-            <p>
-              Carry suitable clothing, comfortable shoes, drinking water,
-              personal necessities, and important travel documents.
-            </p>
-          </article>
-
-          <article class="destination-card">
-            <h3>Respect Local Culture</h3>
-            <p>
-              Learn about local customs and traditions. Dress respectfully when
-              visiting religious places and always ask permission before taking
-              photographs of people.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="introduction">
-        <div class="intro-content">
-          <h2>Explore Responsibly</h2>
+      <section class="travel-responsible" aria-labelledby="responsible-title">
+        <div class="travel-responsible-inner">
+          <h2 id="responsible-title">Explore Responsibly</h2>
           <p>
             Tigray has a rich history, unique traditions, and remarkable
             cultural heritage. Visitors can help preserve these resources by
@@ -84,36 +86,38 @@
         </div>
       </section>
 
-      <section class="featured-destinations">
-        <div class="section-heading">
-          <h2>What Makes Tigray Special?</h2>
-          <p>Discover some of the experiences the region has to offer.</p>
-        </div>
+      <section class="travel-special" aria-labelledby="special-title">
+        <div class="travel-special-inner">
+          <div class="travel-special-heading">
+            <h2 id="special-title">What Makes Tigray Special?</h2>
+            <p>Discover some of the experiences the region has to offer.</p>
+          </div>
 
-        <div class="destination-container">
-          <article class="destination-card">
-            <h3>Historical Heritage</h3>
-            <p>
-              Explore the history of the ancient Kingdom of Aksum and discover
-              the region's remarkable historical landmarks.
-            </p>
-          </article>
+          <div class="travel-special-topics">
+            <article class="travel-special-topic">
+              <h3>Historical Heritage</h3>
+              <p>
+                Explore the history of the ancient Kingdom of Aksum and discover
+                the region's remarkable historical landmarks.
+              </p>
+            </article>
 
-          <article class="destination-card">
-            <h3>Natural Landscapes</h3>
-            <p>
-              Experience the beauty of the Gheralta Mountains and the
-              distinctive landscapes of Tigray.
-            </p>
-          </article>
+            <article class="travel-special-topic">
+              <h3>Natural Landscapes</h3>
+              <p>
+                Experience the beauty of the Gheralta Mountains and the
+                distinctive landscapes of Tigray.
+              </p>
+            </article>
 
-          <article class="destination-card">
-            <h3>Local Traditions</h3>
-            <p>
-              Learn about Tigrayan food, hospitality, traditional practices, and
-              cultural celebrations.
-            </p>
-          </article>
+            <article class="travel-special-topic">
+              <h3>Local Traditions</h3>
+              <p>
+                Learn about Tigrayan food, hospitality, traditional practices, and
+                cultural celebrations.
+              </p>
+            </article>
+          </div>
         </div>
       </section>
     </main>

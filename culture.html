@@ -8,17 +8,18 @@
   </head>
 
   <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <!-- Header and Navigation -->
     <header>
-      <h1 class="logo">
+      <div class="logo">
         <a href="index.html">Discover Tigray</a>
-      </h1>
+      </div>
 
       <nav class="navbar">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="destinations.html">Destinations</a></li>
-          <li><a href="culture.html">History & Culture</a></li>
+          <li><a href="culture.html" aria-current="page">History & Culture</a></li>
           <li><a href="food.html">Food & Traditions</a></li>
           <li><a href="travel.html">Travel Guide</a></li>
         </ul>
@@ -26,79 +27,77 @@
     </header>
 
     <!-- Main Content -->
-    <main>
-      <section class="featured-destinations">
-        <!-- Page Introduction -->
-        <div class="section-heading">
-          <h2>Discover the History & Culture of Tigray</h2>
+    <main id="main-content" class="culture-page">
+      <section class="culture-intro" aria-labelledby="culture-title">
+        <h1 id="culture-title">Discover the History &amp; Culture of Tigray</h1>
+        <p>
+          Explore the ancient civilizations, religious heritage, traditional
+          architecture, and cultural identity of Tigray.
+        </p>
+      </section>
 
-          <p>
-            Explore the ancient civilizations, religious heritage, traditional
-            architecture, and cultural identity of Tigray.
-          </p>
-        </div>
-
-        <!-- Historical Heritage -->
-        <div class="destination-container">
-          <!-- Ancient Kingdom of Aksum -->
-          <article class="destination-card">
+      <section class="culture-stories" aria-label="History and cultural heritage">
+        <article class="culture-story culture-story--aksum">
+          <div class="culture-story-image">
             <img src="images/aksum.jpg" alt="Ancient stone stelae of Aksum" />
-
-            <h3>Ancient Kingdom of Aksum</h3>
-
+          </div>
+          <div class="culture-story-copy">
+            <h2>Ancient Kingdom of Aksum</h2>
             <p>
               The Kingdom of Aksum was one of the great ancient civilizations of
               the Horn of Africa. It developed an important trading network and
               left behind remarkable monuments, inscriptions, and archaeological
               remains.
             </p>
-          </article>
+          </div>
+        </article>
 
-          <!-- Rock-Hewn Churches -->
-          <article class="destination-card">
+        <article class="culture-story culture-story--churches">
+          <div class="culture-story-image">
             <img
               src="images/gheralta_mountains.jpg"
               alt="Gheralta Mountains and surrounding landscape"
             />
-
-            <h3>Rock-Hewn Churches</h3>
-
+          </div>
+          <div class="culture-story-copy">
+            <h2>Rock-Hewn Churches</h2>
             <p>
               Tigray is famous for its ancient rock-hewn churches. Many were
               carved directly into mountains and cliffs, displaying remarkable
               craftsmanship and religious architectural heritage.
             </p>
-          </article>
+          </div>
+        </article>
 
-          <!-- Religious Heritage -->
-          <article class="destination-card">
+        <article class="culture-story culture-story--religious">
+          <div class="culture-story-image">
             <img
               src="images/debre-damo.jpg"
               alt="Historic Debre Damo monastery"
             />
-
-            <h3>Religious Heritage</h3>
-
+          </div>
+          <div class="culture-story-copy">
+            <h2>Religious Heritage</h2>
             <p>
               Tigray has a long-standing religious heritage. Historic
               monasteries and churches preserve important traditions, religious
               manuscripts, and distinctive architectural styles.
             </p>
-          </article>
-        </div>
+          </div>
+        </article>
       </section>
 
-      <!-- Cultural Identity -->
-      <section class="introduction">
-        <div class="intro-content">
-          <h2>The Cultural Identity of Tigray</h2>
-
-          <p>
-            Tigray has a rich cultural identity expressed through its language,
-            music, dance, clothing, food, and traditional celebrations. Tigrinya
-            is widely spoken in the region. These cultural practices reflect
-            generations of history and community traditions.
-          </p>
+      <section class="culture-identity" aria-labelledby="culture-identity-title">
+        <div class="culture-identity-inner">
+          <h2 id="culture-identity-title">The Cultural Identity of Tigray</h2>
+          <div class="culture-identity-copy">
+            <p>
+              Tigray has a rich cultural identity expressed through its language,
+              music, dance, clothing, food, and traditional celebrations. Tigrinya
+              is widely spoken in the region. These cultural practices reflect
+              generations of history and community traditions.
+            </p>
+          </div>
         </div>
       </section>
     </main>
